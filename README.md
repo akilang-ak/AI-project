@@ -289,3 +289,14 @@ Project: Enterprise AI Customer Intelligence & Operations Platform
 Development Duration: 5 Days
 
 Language: Python
+
+## Project Features
+
+- Customer churn prediction
+- Revenue prediction
+- Customer segmentation
+- Support ticket classification
+- Document intelligence
+- RAG knowledge assistant
+- Autonomous AI agent
+- Human-in-the-Loop approval
