@@ -1,0 +1,32 @@
+customer_id,name,age,city,tenure_months,join_date,api_city,api_company,ticket_id,category,priority,status
+1,Arun,25.0,Coimbatore,12,2022-01-01,Gwenborough,Romaguera-Crona,23.0,Technical,Medium,Closed
+2,Bala,30.0,Chennai,24,2022-01-31,Wisokyburgh,Deckow-Crist,,,,
+3,Charan,35.0,Madurai,36,2022-03-02,McKenziehaven,Romaguera-Jacobson,15.0,Billing,High,Open
+4,David,34.0,Salem,8,2022-04-01,South Elvis,Robel-Corkery,,,,
+5,Ethan,40.0,Trichy,48,2022-05-01,Roscoeview,Keebler LLC,12.0,Billing,Low,Pending
+5,Ethan,40.0,Trichy,48,2022-05-01,Roscoeview,Keebler LLC,20.0,Technical,Low,Closed
+6,Farhan,32.0,Chennai,18,2022-05-31,South Christy,Considine-Lockman,22.0,Billing,High,Pending
+6,Farhan,32.0,Chennai,18,2022-05-31,South Christy,Considine-Lockman,25.0,Technical,Low,Pending
+7,Gokul,29.0,Coimbatore,30,2022-06-30,Howemouth,Johns Group,2.0,Delivery,Medium,Closed
+7,Gokul,29.0,Coimbatore,30,2022-06-30,Howemouth,Johns Group,7.0,Delivery,Medium,Closed
+8,Hari,45.0,Unknown,60,2022-07-30,Aliyaview,Abernathy Group,,,,
+9,Irfan,38.0,Salem,15,2022-08-29,Bartholomebury,Yost and Sons,3.0,Technical,Medium,Pending
+9,Irfan,38.0,Salem,15,2022-08-29,Bartholomebury,Yost and Sons,5.0,Account,Medium,Open
+9,Irfan,38.0,Salem,15,2022-08-29,Bartholomebury,Yost and Sons,9.0,Technical,High,Pending
+10,John,26.0,Trichy,6,2022-09-28,Lebsackbury,Hoeger LLC,,,,
+11,Kiran,31.0,Chennai,22,2022-10-28,,,4.0,Billing,Low,Closed
+11,Kiran,31.0,Chennai,22,2022-10-28,,,11.0,Technical,High,Open
+12,Lokesh,36.0,Coimbatore,40,2022-11-27,,,1.0,Account,Low,Open
+12,Lokesh,36.0,Coimbatore,40,2022-11-27,,,8.0,Account,High,Pending
+12,Lokesh,36.0,Coimbatore,40,2022-11-27,,,10.0,Account,Low,Open
+13,Manoj,42.0,Madurai,55,2022-12-27,,,,,,
+14,Naveen,27.0,Salem,10,2023-01-26,,,16.0,Billing,Medium,Closed
+15,Om,33.0,Trichy,28,2023-02-25,,,24.0,Delivery,Medium,Open
+16,Praveen,39.0,Chennai,44,2023-03-27,,,17.0,Billing,High,Pending
+17,Rahul,24.0,Coimbatore,5,2023-04-26,,,14.0,Technical,Low,Pending
+17,Rahul,24.0,Coimbatore,5,2023-04-26,,,19.0,Delivery,High,Closed
+17,Rahul,24.0,Coimbatore,5,2023-04-26,,,21.0,Delivery,Medium,Pending
+18,Sanjay,41.0,Madurai,50,2023-05-26,,,6.0,Account,Low,Closed
+19,Tarun,34.0,Salem,32,2023-06-25,,,13.0,Delivery,Medium,Open
+19,Tarun,34.0,Salem,32,2023-06-25,,,18.0,Delivery,Medium,Closed
+20,Vijay,37.0,Trichy,38,2023-07-25,,,,,,

@@ -1,0 +1,31 @@
+customer_id,name,age,city,tenure_months,join_date,api_city,api_company,sale_id,revenue,product,sale_date
+1,Arun,25.0,Coimbatore,12,2022-01-01,Gwenborough,Romaguera-Crona,102,10590.0,Tablet,2025-01-11
+1,Arun,25.0,Coimbatore,12,2022-01-01,Gwenborough,Romaguera-Crona,103,4530.0,Laptop,2025-01-21
+1,Arun,25.0,Coimbatore,12,2022-01-01,Gwenborough,Romaguera-Crona,106,1092.0,Laptop,2025-02-20
+2,Bala,30.0,Chennai,24,2022-01-31,Wisokyburgh,Deckow-Crist,116,13346.0,Laptop,2025-05-31
+3,Charan,35.0,Madurai,36,2022-03-02,McKenziehaven,Romaguera-Jacobson,123,12828.0,Tablet,2025-08-09
+5,Ethan,40.0,Trichy,48,2022-05-01,Roscoeview,Keebler LLC,101,3373.0,Tablet,2025-01-01
+5,Ethan,40.0,Trichy,48,2022-05-01,Roscoeview,Keebler LLC,119,1460.0,Mobile,2025-06-30
+6,Farhan,32.0,Chennai,18,2022-05-31,South Christy,Considine-Lockman,105,2367.0,Laptop,2025-02-10
+6,Farhan,32.0,Chennai,18,2022-05-31,South Christy,Considine-Lockman,121,2740.0,Software,2025-07-20
+6,Farhan,32.0,Chennai,18,2022-05-31,South Christy,Considine-Lockman,130,2619.0,Mobile,2025-10-18
+7,Gokul,29.0,Coimbatore,30,2022-06-30,Howemouth,Johns Group,117,4530.0,Tablet,2025-06-10
+8,Hari,45.0,Unknown,60,2022-07-30,Aliyaview,Abernathy Group,104,4257.0,Software,2025-01-31
+8,Hari,45.0,Unknown,60,2022-07-30,Aliyaview,Abernathy Group,107,14551.0,Laptop,2025-03-02
+8,Hari,45.0,Unknown,60,2022-07-30,Aliyaview,Abernathy Group,109,2360.0,Tablet,2025-03-22
+9,Irfan,38.0,Salem,15,2022-08-29,Bartholomebury,Yost and Sons,120,12868.0,Tablet,2025-07-10
+11,Kiran,31.0,Chennai,22,2022-10-28,,,112,12122.0,Tablet,2025-04-21
+13,Manoj,42.0,Madurai,55,2022-12-27,,,114,8561.0,Software,2025-05-11
+13,Manoj,42.0,Madurai,55,2022-12-27,,,115,3042.0,Software,2025-05-21
+13,Manoj,42.0,Madurai,55,2022-12-27,,,122,6280.0,Mobile,2025-07-30
+14,Naveen,27.0,Salem,10,2023-01-26,,,127,3518.0,Software,2025-09-18
+15,Om,33.0,Trichy,28,2023-02-25,,,108,7719.0,Mobile,2025-03-12
+15,Om,33.0,Trichy,28,2023-02-25,,,126,8448.0,Tablet,2025-09-08
+15,Om,33.0,Trichy,28,2023-02-25,,,128,2655.0,Laptop,2025-09-28
+16,Praveen,39.0,Chennai,44,2023-03-27,,,110,1082.0,Tablet,2025-04-01
+17,Rahul,24.0,Coimbatore,5,2023-04-26,,,125,2718.0,Mobile,2025-08-29
+18,Sanjay,41.0,Madurai,50,2023-05-26,,,111,2841.0,Mobile,2025-04-11
+18,Sanjay,41.0,Madurai,50,2023-05-26,,,129,13089.0,Software,2025-10-08
+19,Tarun,34.0,Salem,32,2023-06-25,,,113,9421.0,Mobile,2025-05-01
+19,Tarun,34.0,Salem,32,2023-06-25,,,124,12359.0,Software,2025-08-19
+20,Vijay,37.0,Trichy,38,2023-07-25,,,118,9613.0,Software,2025-06-20

@@ -1,0 +1,32 @@
+[
+    {
+        "question": "How can customers request a refund?",
+        "expected": "refund within 7 days",
+        "retrieved_text": "company customer support policy 1. account support customers who cannot access their accounts should use the password reset option. if the issue continues, contact the support team. 2. refund policy customers can request a refund within 7 days of purchase. refund requests must include the order id and purchase details. 3. delivery policy standard delivery usually takes 3 to 5 business days. customers can contact support if their delivery is delayed. 4. technical support technical issues should be reported to the technical support department. customers should provide screenshots and a description of the problem.",
+        "passed": true
+    },
+    {
+        "question": "How long does standard delivery take?",
+        "expected": "3 to 5 business days",
+        "retrieved_text": "company customer support policy 1. account support customers who cannot access their accounts should use the password reset option. if the issue continues, contact the support team. 2. refund policy customers can request a refund within 7 days of purchase. refund requests must include the order id and purchase details. 3. delivery policy standard delivery usually takes 3 to 5 business days. customers can contact support if their delivery is delayed. 4. technical support technical issues should be reported to the technical support department. customers should provide screenshots and a description of the problem.",
+        "passed": true
+    },
+    {
+        "question": "What should customers do if they cannot access their account?",
+        "expected": "password reset",
+        "retrieved_text": "company customer support policy 1. account support customers who cannot access their accounts should use the password reset option. if the issue continues, contact the support team. 2. refund policy customers can request a refund within 7 days of purchase. refund requests must include the order id and purchase details. 3. delivery policy standard delivery usually takes 3 to 5 business days. customers can contact support if their delivery is delayed. 4. technical support technical issues should be reported to the technical support department. customers should provide screenshots and a description of the problem.",
+        "passed": true
+    },
+    {
+        "question": "Which department handles technical issues?",
+        "expected": "technical support department",
+        "retrieved_text": "company customer support policy 1. account support customers who cannot access their accounts should use the password reset option. if the issue continues, contact the support team. 2. refund policy customers can request a refund within 7 days of purchase. refund requests must include the order id and purchase details. 3. delivery policy standard delivery usually takes 3 to 5 business days. customers can contact support if their delivery is delayed. 4. technical support technical issues should be reported to the technical support department. customers should provide screenshots and a description of the problem.",
+        "passed": true
+    },
+    {
+        "question": "What information is required for a refund?",
+        "expected": "order ID",
+        "retrieved_text": "company customer support policy 1. account support customers who cannot access their accounts should use the password reset option. if the issue continues, contact the support team. 2. refund policy customers can request a refund within 7 days of purchase. refund requests must include the order id and purchase details. 3. delivery policy standard delivery usually takes 3 to 5 business days. customers can contact support if their delivery is delayed. 4. technical support technical issues should be reported to the technical support department. customers should provide screenshots and a description of the problem.",
+        "passed": true
+    }
+]

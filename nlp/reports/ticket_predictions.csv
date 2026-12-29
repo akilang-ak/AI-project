@@ -1,0 +1,26 @@
+ticket_id,customer_id,category,priority,status,message,predicted_category
+1,12,Account,Low,Open,I cannot log in to my account.,Account
+2,7,Delivery,Medium,Closed,My order has not been delivered.,Delivery
+3,9,Technical,Medium,Pending,The system keeps crashing.,Technical
+4,11,Billing,Low,Closed,Please explain the payment on my bill.,Billing
+5,9,Account,Medium,Open,Please help me reset my account password.,Account
+6,18,Account,Low,Closed,Please help me reset my account password.,Account
+7,7,Delivery,Medium,Closed,My order has not been delivered.,Delivery
+8,12,Account,High,Pending,I cannot log in to my account.,Account
+9,9,Technical,High,Pending,I need technical support for this issue.,Technical
+10,12,Account,Low,Open,I cannot log in to my account.,Account
+11,11,Technical,High,Open,The application is not working properly.,Technical
+12,5,Billing,Low,Pending,I was charged an incorrect amount.,Billing
+13,19,Delivery,Medium,Open,Please check my delayed shipment.,Delivery
+14,17,Technical,Low,Pending,I am getting an error while using the website.,Technical
+15,3,Billing,High,Open,I was charged an incorrect amount.,Billing
+16,14,Billing,Medium,Closed,Please explain the payment on my bill.,Billing
+17,16,Billing,High,Pending,I need help with my billing statement.,Billing
+18,19,Delivery,Medium,Closed,Please check my delayed shipment.,Delivery
+19,17,Delivery,High,Closed,My package has not arrived yet.,Delivery
+20,5,Technical,Low,Closed,The system keeps crashing.,Technical
+21,17,Delivery,Medium,Pending,My order has not been delivered.,Delivery
+22,6,Billing,High,Pending,Please explain the payment on my bill.,Billing
+23,1,Technical,Medium,Closed,I need technical support for this issue.,Technical
+24,15,Delivery,Medium,Open,I want to know my delivery status.,Delivery
+25,6,Technical,Low,Pending,The system keeps crashing.,Technical

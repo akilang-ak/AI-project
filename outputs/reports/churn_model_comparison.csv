@@ -1,0 +1,5 @@
+Model,Accuracy,F1,ROC_AUC
+Logistic Regression,0.2,0.0,0.16666666666666669
+Decision Tree,0.4,0.0,0.33333333333333337
+Random Forest,0.4,0.0,0.33333333333333337
+Tuned Random Forest,0.6,0.0,0.5

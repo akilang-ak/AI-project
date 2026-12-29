@@ -1,0 +1,6 @@
+DAY 2 MACHINE LEARNING REPORT
+========================================
+Customers: 20
+Churn labels: SIMULATED - not historical ground truth
+Segments: 5
+Churn model and revenue model saved.

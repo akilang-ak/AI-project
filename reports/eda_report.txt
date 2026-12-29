@@ -1,0 +1,144 @@
+ENTERPRISE AI PLATFORM - DAY 1 EDA REPORT
+==================================================
+
+DATASET: customers
+Rows: 20
+Columns: 8
+Missing values: 20
+
+Column information:
+customer_id               int64
+name                     string
+age                     float64
+city                     string
+tenure_months             int64
+join_date        datetime64[us]
+api_city                    str
+api_company                 str
+dtype: object
+
+Statistical summary:
+        customer_id  name        age        city  tenure_months            join_date     api_city      api_company
+count      20.00000    20  20.000000          20      20.000000                   20           10               10
+unique          NaN    20        NaN           6            NaN                  NaN           10               10
+top             NaN  Arun        NaN  Coimbatore            NaN                  NaN  Gwenborough  Romaguera-Crona
+freq            NaN     1        NaN           4            NaN                  NaN            1                1
+mean       10.50000   NaN  33.900000         NaN      29.050000  2022-10-13 00:00:00          NaN              NaN
+min         1.00000   NaN  24.000000         NaN       5.000000  2022-01-01 00:00:00          NaN              NaN
+25%         5.75000   NaN  29.750000         NaN      14.250000  2022-05-23 12:00:00          NaN              NaN
+50%        10.50000   NaN  34.000000         NaN      29.000000  2022-10-13 00:00:00          NaN              NaN
+75%        15.25000   NaN  38.250000         NaN      41.000000  2023-03-04 12:00:00          NaN              NaN
+max        20.00000   NaN  45.000000         NaN      60.000000  2023-07-25 00:00:00          NaN              NaN
+std         5.91608   NaN   5.955095         NaN      17.033944                  NaN          NaN              NaN
+
+DATASET: sales
+Rows: 30
+Columns: 5
+Missing values: 0
+
+Column information:
+sale_id                 int64
+customer_id             int64
+revenue               float64
+product                string
+sale_date      datetime64[us]
+dtype: object
+
+Statistical summary:
+           sale_id  customer_id       revenue product            sale_date
+count    30.000000    30.000000     30.000000      30                   30
+unique         NaN          NaN           NaN       4                  NaN
+top            NaN          NaN           NaN  Tablet                  NaN
+freq           NaN          NaN           NaN       9                  NaN
+mean    115.500000    10.400000   6565.966667     NaN  2025-05-26 00:00:00
+min     101.000000     1.000000   1082.000000     NaN  2025-01-01 00:00:00
+25%     108.250000     6.000000   2723.500000     NaN  2025-03-14 12:00:00
+50%     115.500000    10.000000   4530.000000     NaN  2025-05-26 00:00:00
+75%     122.750000    15.000000  10345.750000     NaN  2025-08-06 12:00:00
+max     130.000000    20.000000  14551.000000     NaN  2025-10-18 00:00:00
+std       8.803408     6.060613   4469.625815     NaN                  NaN
+
+DATASET: employees
+Rows: 10
+Columns: 4
+Missing values: 0
+
+Column information:
+employee_id       int64
+employee_name    string
+department       string
+salary            int64
+dtype: object
+
+Statistical summary:
+        employee_id employee_name department        salary
+count      10.00000            10         10     10.000000
+unique          NaN            10          4           NaN
+top             NaN    Employee 1      Sales           NaN
+freq            NaN             1          4           NaN
+mean        5.50000           NaN        NaN  49142.000000
+std         3.02765           NaN        NaN  14859.144577
+min         1.00000           NaN        NaN  21993.000000
+25%         3.25000           NaN        NaN  46867.750000
+50%         5.50000           NaN        NaN  54782.500000
+75%         7.75000           NaN        NaN  58216.750000
+max        10.00000           NaN        NaN  65833.000000
+
+DATASET: tickets
+Rows: 25
+Columns: 5
+Missing values: 0
+
+Column information:
+ticket_id       int64
+customer_id     int64
+category       string
+priority       string
+status         string
+dtype: object
+
+Statistical summary:
+        ticket_id  customer_id  category priority  status
+count   25.000000    25.000000        25       25      25
+unique        NaN          NaN         4        3       3
+top           NaN          NaN  Delivery   Medium  Closed
+freq          NaN          NaN         7       10       9
+mean    13.000000    11.080000       NaN      NaN     NaN
+std      7.359801     5.275099       NaN      NaN     NaN
+min      1.000000     1.000000       NaN      NaN     NaN
+25%      7.000000     7.000000       NaN      NaN     NaN
+50%     13.000000    11.000000       NaN      NaN     NaN
+75%     19.000000    16.000000       NaN      NaN     NaN
+max     25.000000    19.000000       NaN      NaN     NaN
+
+BUSINESS SUMMARY
+Total unique customers: 20
+Total revenue: 196979.00
+Average revenue per sale: 6565.97
+
+CITY SUMMARY
+      city  total_customers  average_age  average_tenure
+   Chennai                4    33.000000           27.00
+Coimbatore                4    28.500000           21.75
+   Madurai                3    39.333333           47.00
+     Salem                4    33.250000           16.25
+    Trichy                4    34.000000           30.00
+   Unknown                1    45.000000           60.00
+
+PRODUCT SUMMARY
+ product  total_revenue  total_sales
+  Laptop        38541.0            6
+  Mobile        33058.0            7
+Software        57179.0            8
+  Tablet        68201.0            9
+
+SUPPORT TICKET SUMMARY
+ category  ticket_count
+  Account             5
+  Billing             6
+ Delivery             7
+Technical             7
+
+CHARTS GENERATED: 5
+
+DAY 1 DATA ENGINEERING COMPLETED.

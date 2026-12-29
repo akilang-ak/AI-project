@@ -1,0 +1,21 @@
+customer_id,name,age,city,tenure_months,join_date,api_city,api_company,total_revenue,purchase_count,average_order_value,churn,segment
+1,Arun,25.0,Coimbatore,12,2022-01-01,Gwenborough,Romaguera-Crona,16212.0,3.0,5404.0,1,2
+2,Bala,30.0,Chennai,24,2022-01-31,Wisokyburgh,Deckow-Crist,13346.0,1.0,13346.0,0,0
+3,Charan,35.0,Madurai,36,2022-03-02,McKenziehaven,Romaguera-Jacobson,12828.0,1.0,12828.0,0,0
+4,David,34.0,Salem,8,2022-04-01,South Elvis,Robel-Corkery,0.0,0.0,0.0,0,3
+5,Ethan,40.0,Trichy,48,2022-05-01,Roscoeview,Keebler LLC,4833.0,2.0,2416.5,1,1
+6,Farhan,32.0,Chennai,18,2022-05-31,South Christy,Considine-Lockman,7726.0,3.0,2575.3333333333335,1,2
+7,Gokul,29.0,Coimbatore,30,2022-06-30,Howemouth,Johns Group,4530.0,1.0,4530.0,1,3
+8,Hari,45.0,Unknown,60,2022-07-30,Aliyaview,Abernathy Group,21168.0,3.0,7056.0,0,4
+9,Irfan,38.0,Salem,15,2022-08-29,Bartholomebury,Yost and Sons,12868.0,1.0,12868.0,0,0
+10,John,26.0,Trichy,6,2022-09-28,Lebsackbury,Hoeger LLC,0.0,0.0,0.0,0,3
+11,Kiran,31.0,Chennai,22,2022-10-28,,,12122.0,1.0,12122.0,1,0
+12,Lokesh,36.0,Coimbatore,40,2022-11-27,,,0.0,0.0,0.0,0,1
+13,Manoj,42.0,Madurai,55,2022-12-27,,,17883.0,3.0,5961.0,0,4
+14,Naveen,27.0,Salem,10,2023-01-26,,,3518.0,1.0,3518.0,1,3
+15,Om,33.0,Trichy,28,2023-02-25,,,18822.0,3.0,6274.0,1,2
+16,Praveen,39.0,Chennai,44,2023-03-27,,,1082.0,1.0,1082.0,1,1
+17,Rahul,24.0,Coimbatore,5,2023-04-26,,,2718.0,1.0,2718.0,1,3
+18,Sanjay,41.0,Madurai,50,2023-05-26,,,15930.0,2.0,7965.0,0,4
+19,Tarun,34.0,Salem,32,2023-06-25,,,21780.0,2.0,10890.0,0,0
+20,Vijay,37.0,Trichy,38,2023-07-25,,,9613.0,1.0,9613.0,1,0

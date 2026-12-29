@@ -1,0 +1,231 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Enterprise AI Agent</title>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background: #f2f4f8;
+            margin: 0;
+            padding: 30px;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: 40px auto;
+            background: white;
+            padding: 30px;
+            border-radius: 12px;
+            box-shadow: 0 4px 15px #0001;
+        }
+
+        h1 {
+            text-align: center;
+            color: #243b65;
+        }
+
+        textarea {
+            width: 100%;
+            height: 100px;
+            padding: 10px;
+            box-sizing: border-box;
+            font-size: 16px;
+            margin: 15px 0;
+        }
+
+        button {
+            padding: 12px 20px;
+            border: none;
+            border-radius: 6px;
+            color: white;
+            cursor: pointer;
+            margin: 5px;
+            font-size: 15px;
+        }
+
+        .run {
+            background: #2563eb;
+        }
+
+        .approve {
+            background: #16a34a;
+        }
+
+        .reject {
+            background: #dc2626;
+        }
+
+        #output {
+            background: #f1f5f9;
+            padding: 15px;
+            white-space: pre-wrap;
+            overflow-wrap: anywhere;
+            border-radius: 6px;
+            margin-top: 15px;
+        }
+
+        #approval {
+            margin-top: 20px;
+            padding: 15px;
+            background: #fff7ed;
+            border-radius: 8px;
+        }
+
+        #approval[hidden] {
+            display: none;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    <h1>Enterprise AI Agent</h1>
+
+    <p>Enter your business goal:</p>
+
+    <textarea id="goal"
+        placeholder="Example: Show me March sales"></textarea>
+
+    <button class="run" onclick="runAgent()">
+        Run Agent
+    </button>
+
+    <h3>Agent Result</h3>
+
+    <pre id="output">Your results will appear here.</pre>
+
+    <div id="approval" hidden>
+        <h3>Human Approval Required</h3>
+
+        <p id="approvalMessage">
+            This action requires approval.
+        </p>
+
+        <button class="approve" onclick="sendApproval('approve')">
+            Approve CRM Update
+        </button>
+
+        <button class="reject" onclick="sendApproval('reject')">
+            Reject CRM Update
+        </button>
+    </div>
+
+</div>
+
+<script>
+
+    const API_URL = "http://127.0.0.1:8000";
+
+    let currentActionId = null;
+
+    async function runAgent() {
+
+        const goal = document.getElementById("goal").value;
+
+        const output = document.getElementById("output");
+        const approval = document.getElementById("approval");
+
+        if (!goal.trim()) {
+            output.textContent = "Please enter a goal.";
+            return;
+        }
+
+        approval.hidden = true;
+        currentActionId = null;
+        output.textContent = "Agent is running...";
+
+        try {
+
+            const response = await fetch(
+                API_URL + "/agent/run",
+                {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({
+                        goal: goal
+                    })
+                }
+            );
+
+            const data = await response.json();
+
+            output.textContent = JSON.stringify(data, null, 4);
+
+            if (data.status === "pending_approval") {
+
+                currentActionId = data.action_id;
+
+                document.getElementById("approvalMessage").textContent =
+                    "Approval required for CRM update: Customer " +
+                    data.action.arguments.customer_id +
+                    ", new city: " +
+                    data.action.arguments.value;
+
+                approval.hidden = false;
+            }
+
+        } catch (error) {
+
+            output.textContent =
+                "Connection error. Please check the backend server.";
+
+        }
+    }
+
+
+    async function sendApproval(decision) {
+
+        const output = document.getElementById("output");
+
+        if (!currentActionId) {
+            output.textContent = "No pending approval found.";
+            return;
+        }
+
+        output.textContent = "Processing approval...";
+
+        try {
+
+            const response = await fetch(
+                API_URL + "/agent/approval",
+                {
+                    method: "POST",
+                    headers: {
+                        "Content-Type": "application/json"
+                    },
+                    body: JSON.stringify({
+                        action_id: currentActionId,
+                        decision: decision
+                    })
+                }
+            );
+
+            const data = await response.json();
+
+            output.textContent = JSON.stringify(data, null, 4);
+
+            if (response.ok) {
+                currentActionId = null;
+                document.getElementById("approval").hidden = true;
+            }
+
+        } catch (error) {
+
+            output.textContent =
+                "Approval connection error. Check the backend server.";
+
+        }
+    }
+
+</script>
+
+</body>
+</html>

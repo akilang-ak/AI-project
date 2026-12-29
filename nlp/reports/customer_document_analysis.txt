@@ -1,0 +1,21 @@
+CUSTOMER SUPPORT TICKET ANALYSIS
+========================================
+Total tickets: 25
+
+CATEGORY SUMMARY
+Delivery: 7
+Technical: 7
+Billing: 6
+Account: 5
+
+PRIORITY SUMMARY
+Medium: 10
+Low: 8
+High: 7
+
+STATUS SUMMARY
+Closed: 9
+Pending: 9
+Open: 7
+
+Note: Messages are synthetically generated for demonstration.
